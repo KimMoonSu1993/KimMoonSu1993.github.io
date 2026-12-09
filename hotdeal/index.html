@@ -60,6 +60,19 @@
   .ig:active{transform:translateY(1px)}
   .hero-meta{margin-top:14px; font-size:12px; color:rgba(255,255,255,.55); letter-spacing:0}
 
+  /* 제휴 수수료 고지 (첫 화면) */
+  .disclosure{
+    display:flex; align-items:flex-start; gap:8px; margin:12px 2px 0; padding:9px 12px;
+    border-radius:13px; background:rgba(255,255,255,.72); border:1px solid var(--line);
+    font-size:12px; color:#5f656e; line-height:1.55; letter-spacing:-.01em; word-break:keep-all;
+  }
+  .disclosure .tag{
+    flex:none; margin-top:1px; padding:1px 6px; border-radius:6px;
+    background:#eceef1; color:#757b84; font-size:10.5px; font-weight:800; letter-spacing:0;
+  }
+  .disclosure p{margin:0}
+  .disclosure b{font-weight:800; color:#3f444b}
+
   /* 검색 */
   .search-zone{position:sticky; top:8px; z-index:20; margin:14px 0 0; padding:0 0 10px}
   .search-box{
@@ -152,7 +165,6 @@
     border-radius:11px; background:#fff; border:1px solid var(--line);
     font-size:12.5px; font-weight:700; color:#565c65;
   }
-  .copy{margin:14px 0 0; text-align:center; font-size:11px; color:#a6abb3; letter-spacing:0}
 
   @media (min-width:720px){
     .wrap{max-width:880px; padding:18px 24px 56px}
@@ -176,6 +188,11 @@
     </a>
     <div class="hero-meta">최신 핫딜 10건 · 업데이트 2026.12.09</div>
   </header>
+
+  <aside class="disclosure" role="note" aria-label="제휴 수수료 고지">
+    <span class="tag">광고</span>
+    <p>이 페이지의 링크는 <b>쿠팡 파트너스, 올리브영 쇼핑 큐레이터, 토스쇼핑</b> 등 제휴 활동의 일환으로 일정액의 수수료를 제공받을 수 있습니다.</p>
+  </aside>
 
   <div class="search-zone">
     <div class="search-box" id="searchBox">
@@ -436,14 +453,13 @@
 
   <footer class="foot">
     <div class="notice">
-      이 페이지의 링크는 쿠팡 파트너스, 올리브영 쇼핑 큐레이터, 토스쇼핑 등 제휴 활동의 일환으로
-      일정액의 수수료를 제공받을 수 있으며, 가격은 게시 시점 기준이라 변동될 수 있습니다.
+      가격·구성은 각 카드에 적힌 확인 시점 기준이며, 판매처 사정에 따라 변동될 수 있습니다.
+      결제 금액은 실제 결제 화면에서 확인해 주세요.
     </div>
     <div class="foot-links">
       <a href="https://www.instagram.com/hotdealprice/" target="_blank" rel="noopener">@hotdealprice 인스타</a>
       <a href="https://kimmoonsu1993.github.io/">MS의 리얼 리뷰 허브</a>
     </div>
-    <p class="copy">가격·구성은 각 카드에 적힌 확인 시점 기준입니다.</p>
   </footer>
 </div>
 
