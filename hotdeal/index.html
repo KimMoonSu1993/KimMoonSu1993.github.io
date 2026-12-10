@@ -118,6 +118,7 @@
   }
   .badge.coupang{color:var(--coupang); background:var(--coupang-bg)}
   .badge.oliveyoung{color:var(--oliveyoung); background:var(--oliveyoung-bg)}
+  .badge.ssg{color:#d6001c; background:#fdeaec}
   .badge.namdo{color:var(--namdo); background:var(--namdo-bg)}
   .off{
     padding:3px 8px; border-radius:8px; background:#fff2ec; color:var(--accent);
@@ -186,7 +187,7 @@
       <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="17.4" cy="6.6" r="1.25" fill="currentColor"/></svg>
       인스타 릴스로 보기
     </a>
-    <div class="hero-meta">최신 핫딜 10건 · 업데이트 2026.12.09</div>
+    <div class="hero-meta">최신 핫딜 11건 · 업데이트 2026.12.10</div>
   </header>
 
   <aside class="disclosure" role="note" aria-label="제휴 수수료 고지">
@@ -204,16 +205,40 @@
       <button class="chip" type="button" data-seller="all" aria-pressed="true">전체</button>
       <button class="chip" type="button" data-seller="coupang" aria-pressed="false">쿠팡</button>
       <button class="chip" type="button" data-seller="oliveyoung" aria-pressed="false">올리브영</button>
+      <button class="chip" type="button" data-seller="ssg" aria-pressed="false">SSG</button>
       <button class="chip" type="button" data-seller="namdo" aria-pressed="false">남도장터</button>
     </div>
   </div>
 
   <div class="list-head">
-    <span class="count" id="count">전체 10개</span>
+    <span class="count" id="count">전체 11개</span>
     <span class="sort">최신순</span>
   </div>
 
   <main class="list" id="list">
+      <article class="card" data-seller="ssg" data-search="코카콜라제로350ml24입+갈배사이다제로355ml24입(총48캔)ssg콜라사이다코카콜라제로갈배사이다탄산음료연말홈파티23,571원24,300원">
+        <div class="card-top">
+          <span class="badge ssg">SSG</span>
+          <span class="off">44%</span>
+          <span class="date">12/10 기준</span>
+        </div>
+        <h2 class="title">코카콜라 제로 350ml 24입 + 갈배사이다 제로 355ml 24입 (총 48캔)</h2>
+        <div class="price-row">
+          <strong class="price">24,300원</strong>
+          <s class="list-price">43,700원</s>
+        </div>
+        <div class="feel">
+          <span class="feel-label">체감가</span>
+          <b>23,571원</b>
+          <span class="feel-note">쓱7클럽 729원 적립 시</span>
+        </div>
+        <ul class="units"><li>캔당 506원</li><li>100ml당 144원</li></ul>
+        <div class="points"><p class="point">정상가 43,700원 → 24,300원 · 무료배송 · 분리배송(두 박스)</p><p class="point">코카콜라음료 본사직영 · 리뷰 4.8(75건) · 유통기한 넉넉 80%</p></div>
+        <a class="cta" href="https://www.ssg.com/item/itemView.ssg?itemId=1000632324160" target="_blank" rel="noopener">
+          최저가 보러가기
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h11M12 5.5 18.5 12 12 18.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </article>
       <article class="card" data-seller="coupang" data-search="닥터유다이제초코312g×2통(총624g)쿠팡과자간식탕비실초코다이제닥터유5,494원5,550원">
         <div class="card-top">
           <span class="badge coupang">쿠팡</span>
